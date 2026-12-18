@@ -69,6 +69,6 @@ Komentár je rozdelený do štyroch kapitol zodpovedajúcich vecným celkom Čl.
 
 ## Metóda a výhrady
 
-Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a overené kontrolným súčtom SHA-256. Výklad vznikol bez využitia komerčných právnych databáz, výlučne na základe textu zákona a jeho poznámok pod čiarou. **Judikatúra nie je súčasťou tejto verzie** komentára. Komentár je poskytovaný „tak, ako je", nie je právnou radou a nenahrádza posúdenie konkrétneho prípadu.
+Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a overené kontrolným súčtom SHA-256. Výklad vznikol bez využitia komerčných právnych databáz, výlučne na základe textu zákona a jeho poznámok pod čiarou. **Judikatúra nie je súčasťou tejto verzie** komentára. Komentár je poskytovaný „tak, ako je“, nie je právnou radou a nenahrádza posúdenie konkrétneho prípadu.
 
 Licencia **Apache-2.0**. Výkladový text © 2026 Vojtěch Říha. Ďalšie komentáre: https://github.com/LexaurinTheDog
