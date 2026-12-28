@@ -40,6 +40,13 @@ Ustanovenie § 2 je kľúčovou definičnou normou celého zákona. Od pojmu vol
 
 Príklad: Obchodná spoločnosť si počas kampane objedná a zaplatí sériu billboardov s výzvou nevoliť určitú stranu. Ide o činnosť v neprospech politickej strany, za ktorú sa obvykle platí, vykonanú subjektom, ktorý nie je uvedený v odseku 1; spoločnosť porušuje zákaz podľa § 2 ods. 3 a hrozí jej pokuta podľa § 19 ods. 10.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [12Svp/1/2022](https://obcan.justice.sk/content/public/item/1a031456-91a1-4620-a3e2-67e0f8361db1) — 19. 12. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-12Svp-1-2022.md)
+  > „Z vyššie uvedenej definície volebnej kampane možno vyvodiť nasledujúce pojmové znaky volebnej kampane: a. subjekty vedúce volebnú kampaň, b. podstata a účel volebnej kampane a“
+  >
+  > „c. odplatný charakter činnosti, ktorá je predmetom volebnej kampane.“
+
 ### § 3 — Financovanie volebnej kampane politickej strany vo voľbách do Národnej rady Slovenskej republiky a do Európskeho parlamentu
 
 **Znenie predpisu:**
